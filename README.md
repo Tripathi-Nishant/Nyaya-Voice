@@ -4,17 +4,17 @@
 
 ---
 
-## 🌟 Key Features
+## Key Features
 
-- **🚀 Automated AI Pipeline**: Real-time simulation of a 10-step legal analysis flow.
-- **🎙️ Bilingual Voice Support**: Intelligent handling of Hindi and English queries catering to rural demographics.
-- **🔐 Legal Verification Layer**: Cross-references AI-generated responses with an internal "Rule Book" (`legal_book.json`) to provide a confidence score.
-- **❓ Active Clarification Engine**: Detects low-confidence queries and requests additional information in the source language.
-- **✨ Premium Glassmorphism UI**: A high-fidelity, interactive interface designed for maximum visual impact during demos.
+- **▪️Automated AI Pipeline**: Real-time simulation of a 10-step legal analysis flow.
+- **▪️ Bilingual Voice Support**: Intelligent handling of Hindi and English queries catering to rural demographics.
+- **▪️ Legal Verification Layer**: Cross-references AI-generated responses with an internal "Rule Book" (`legal_book.json`) to provide a confidence score.
+- **▪️ Active Clarification Engine**: Detects low-confidence queries and requests additional information in the source language.
+- **▪️ Premium Glassmorphism UI**: A high-fidelity, interactive interface designed for maximum visual impact during demos.
 
 ---
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 - **Frontend**: Vanilla HTML5, Modern CSS (Glassmorphism), JavaScript (ES6+).
 - **Backend**: Node.js, Express.js.
@@ -23,7 +23,7 @@
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```text
 nyayavoice/
@@ -47,7 +47,7 @@ nyayavoice/
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### 1. Prerequisites
 - [Node.js](https://nodejs.org/) (v14 or higher)
@@ -86,7 +86,7 @@ Ensure the following files are in their respective folders for the demo to work 
 
 ---
 
-## ⚖️ Legal Verification Logic
+## Legal Verification Logic
 
 The system assigns a **Confidence Score** based on verification against the local `legal_book.json`:
 
@@ -95,9 +95,7 @@ The system assigns a **Confidence Score** based on verification against the loca
 
 ---
 
-## 👨‍💻 Developer Notes
+## Developer Notes
 This system is designed for high-stakes presentations where stability is paramount. The pipeline logic is deterministic, meaning it uses pre-defined mappings to ensure predictable and error-free execution during live demonstrations.
 
 ---
-
-Developed with ❤️ for the **NyayaVoice** Legal Tech Initiative.
