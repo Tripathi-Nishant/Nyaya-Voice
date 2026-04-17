@@ -1,0 +1,27 @@
+{
+  "cheque_fraud": {
+    "context": "Cheque bounce cases are governed by Section 138 of the NI Act. Legal notice must be sent within 30 days of the bounce memo from the bank.",
+    "law": "Section 138 - Negotiable Instruments Act",
+    "language": "hindi"
+  },
+  "salary_issue": {
+    "context": "Non-payment of wages is a violation of labour rights. Employees can approach the Labour Commissioner or file a suit under the Payment of Wages Act.",
+    "law": "Labour Law",
+    "language": "english"
+  },
+  "online_fraud": {
+    "context": "Financial online fraud should be reported immediately on the national cybercrime portal (1930) or local cyber police station.",
+    "law": "Cyber Crime Law",
+    "language": "hindi"
+  },
+  "rent_issue": {
+    "context": "Landlords are legally bound to return security deposits after deducting legitimate repairs. Tenant rights vary by state but generally protect against arbitrary withholding.",
+    "law": "Tenant Rights",
+    "language": "english"
+  },
+  "unclear_query": {
+    "context": "General legal assistance. Lack of specific details prevents precise law identification.",
+    "law": "Unknown",
+    "language": "hindi"
+  }
+}

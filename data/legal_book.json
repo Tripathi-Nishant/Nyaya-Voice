@@ -1,0 +1,22 @@
+{
+  "Section 138 - Negotiable Instruments Act": {
+    "title": "Cheque Bounce Law",
+    "description": "According to Section 138 of the Negotiable Instruments Act, 1881, the bounce of a cheque is a criminal offense, punishable by imprisonment for up to two years, or with a fine which may extend to twice the amount of the cheque, or both.",
+    "verified": true
+  },
+  "Labour Law": {
+    "title": "Employee Salary Protection",
+    "description": "Under the Payment of Wages Act and other relevant labour laws, an employee is entitled to receive their salary on time. Delay or non-payment of salary can be contested in the Labour Court.",
+    "verified": true
+  },
+  "Cyber Crime Law": {
+    "title": "Online Fraud Protection",
+    "description": "Information Technology Act, 2000 covers online frauds. Sections 66C and 66D deal with identity theft and cheating by personation using computer resources.",
+    "verified": true
+  },
+  "Tenant Rights": {
+    "title": "Rental Dispute Laws",
+    "description": "The Model Tenancy Act ensures that a landlord cannot withhold the security deposit without valid reasons. Disputes can be resolved through the Rent Authority or Rent Court.",
+    "verified": true
+  }
+}
